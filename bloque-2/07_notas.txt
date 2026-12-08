@@ -1,0 +1,3 @@
+Aprendi Como moverme entre diccionarios y poder acceder a diccionarios anidados 
+Aprendi tambien sobre tuplas y conjuntos, acceder a valores, sacar informacion y las comparaciones con &, |, - 
+Por ultimo aprendi sobre como manipular desde pytho archivos tipo .txt

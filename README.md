@@ -4,4 +4,4 @@
 - Ciclo 2 (Bloque 1): Funciones, listas, diccionarios y ciclos más complejos.
 - Maraton: Ejercicios de una maraton de programación
 - Retos: Retos adicionales
-- Bloque 2: Ejercicios de diccionarios conjuntos y tuplas
+- Bloque 2: Ejercicios de diccionarios conjuntos y tuplas. Además, de lectura, escritura y creación de archivos.

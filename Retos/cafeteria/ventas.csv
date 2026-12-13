@@ -1,0 +1,11 @@
+fecha,producto,categoria,cantidad,precio_unitario
+2026-12-01,Empanada,Comida,3,2500
+2026-12-01,Tinto,Bebida,5,1500
+2026-12-01,Pandebono,Comida,4,2000
+2026-12-02,Tinto,Bebida,6,1500
+2026-12-02,Jugo de mora,Bebida,2,4000
+2026-12-02,Empanada,Comida,dos,2500
+2026-12-03,Pandebono,Comida,5,2000
+2026-12-03,Tinto,Bebida,4,1500
+2026-12-03,Almuerzo,Comida,2,12000
+2026-12-03,Jugo de mora,Bebida,1,

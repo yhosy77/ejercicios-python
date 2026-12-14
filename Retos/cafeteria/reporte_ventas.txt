@@ -1,0 +1,8 @@
+=== REPORTE CAFETERÍA ===
+Días con ventas: 3
+Filas descartadas: 2
+Total vendido: $80000
+Producto estrella: Almuerzo ($24000)
+--- Por categoría ---
+Comida: $49500
+Bebida: $30500

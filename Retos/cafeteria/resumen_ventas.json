@@ -1,0 +1,20 @@
+{
+    "dias_con_ventas": 3,
+    "filas_invalidas": 2,
+    "total_vendido": 80000,
+    "por_producto": {
+        "Empanada": 7500,
+        "Tinto": 22500,
+        "Pandebono": 18000,
+        "Jugo de mora": 8000,
+        "Almuerzo": 24000
+    },
+    "por_categoria": {
+        "Comida": 49500,
+        "Bebida": 30500
+    },
+    "producto_estrella": [
+        "Almuerzo",
+        24000
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "nombre": "Samuel",
+    "materias": [
+        "Cálculo",
+        "Física",
+        "POO",
+        "Inglés 7"
+    ],
+    "promedio": 4.3
+}
